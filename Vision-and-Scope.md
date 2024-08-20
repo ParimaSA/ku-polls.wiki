@@ -106,4 +106,5 @@ These features will not be in the initial release, but may be added to future re
 
 ## References
 
-1. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
+1. [Edvantis](https://www.edvantis.com/blog/project-vision-in-software-development/) a suggestions on creating a vision.
+2. [Stellman and Greene](https://cpske.github.io/ISP/vision/Project-Planning-Stellman-and-Greene.pdf) software project planning.
