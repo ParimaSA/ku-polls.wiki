@@ -1,2 +1,24 @@
 # Iteration 1 Plan
-to be added
+Learn Django and implement KU Polls using the [Django Tutorial](https://docs.djangoproject.com/en/4.1/intro/tutorial01/).
+
+<br>
+
+## Features
+**Features to implement in this iteration:**
+1. Display a list of poll questions with multiple choices.
+2. Visiter can select a poll question and select (“vote”) for a choice. His vote is added to the total for that choice.
+3. Visitor can see total votes for each choice in a poll.
+4. Each poll has a publication date (start date) & is visible only on or after this date.
+5. Poll questions and choices can be added or changed using the admin interface.
+
+**Features not implemented in this iteration:**
+* we will not implement any authentication and, as a result, will not track who has replied to each poll question.
+* a user cannot change a previously submitted poll choice, although he can submit another choice (“vote”)
+<br>
+
+## Milestone
+
+<br>
+
+
+
