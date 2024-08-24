@@ -21,6 +21,7 @@ Learn Django and implement KU Polls using the [Django Tutorial](https://docs.dja
 |-----------|
 | Application displays a list of active poll questions and detail pages with the choices available for each question. |
 | A visitor can select and submit a choice ("vote") for a poll question. |
+| Application correctly shows total "votes" for each choice in each poll. The results are persistent across app restarts.|
 
 <br>
 
