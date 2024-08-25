@@ -26,5 +26,9 @@ Process in this iteration is tracked on [Iteration 1 Taskboard](https://github.c
 
 <br>
 
+## Acceptance Criteria
+The project can run successfully without error, and all features implemented in this iteration can work properly.
+
+<br>
 
 
