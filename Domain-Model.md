@@ -8,5 +8,5 @@ Question class contains question_text and pub_date, each question can have many 
 ### Iteration 2
 Additional attribute end_date for Question.
 <br>
-![Iteration1](../domain_model/iteration2.png)
+![Iteration2](../domain_model/iteration2.png)
 
