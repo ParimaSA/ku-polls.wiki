@@ -1,6 +1,6 @@
 # Iteration 2 Plan
 Separate configuration data from code and add end_date to Question.
-Process in this iteration is tracked on [Iteration 2 Taskboard](https://github.com/users/ParimaSA/projects/3)
+Process in this iteration is tracked on [Iteration 2 Taskboard](https://github.com/users/ParimaSA/projects/1/views/3)
 
 <br>
 
@@ -29,8 +29,7 @@ Process in this iteration is tracked on [Iteration 2 Taskboard](https://github.c
 <br>
 
 ## Acceptance Criteria
-The project can run successfully without error, and all features implemented in this iteration can work properly.
-
+The project can run successfully without error, and all features implemented in this iteration can work properly. README has Badge showing tests pass on Github.
 <br>
 
 
