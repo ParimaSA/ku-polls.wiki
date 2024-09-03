@@ -11,7 +11,8 @@ Additional attribute end_date for Question.
 ![Iteration2](https://github.com/ParimaSA/ku-polls/blob/main/domain%20model/iteration2.png)
 
 ### Iteration 3 Domain Model
-`def votes(choice: Choice) -> int:`
+![Iteration3](https://github.com/ParimaSA/ku-polls/blob/main/domain%20model/iteration3.png)
+    def votes(choice: Choice) -> int:`
         `"""Return the total number of votes for a choice."""`
         `return Votes.filter(choice = choice).count()
 `
