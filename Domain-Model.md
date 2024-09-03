@@ -1,12 +1,19 @@
 # Domain Model
 
-### Iteration 1
+### Iteration 1 Domain Model
 Question class contains question_text and pub_date, each question can have many Choices which each one contains choice_text and votes.
 <br>
 ![Iteration1](https://github.com/ParimaSA/ku-polls/blob/main/domain%20model/iteration1.png)
 
-### Iteration 2
+### Iteration 2 Domain Model
 Additional attribute end_date for Question.
 <br>
 ![Iteration2](https://github.com/ParimaSA/ku-polls/blob/main/domain%20model/iteration2.png)
+
+### Iteration 3 Domain Model
+`def votes(choice: Choice) -> int:`
+        `"""Return the total number of votes for a choice."""`
+        `return Votes.filter(choice = choice).count()
+`
+
 
