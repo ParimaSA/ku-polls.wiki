@@ -1,7 +1,7 @@
 # KU Polls Project Plan 
 
 Author: Parima Sangsirakoup   
-Revised: 20-08-2024
+Revised: 08-09-2024
 
 ## Statement of Work
 
