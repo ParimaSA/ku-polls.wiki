@@ -11,11 +11,14 @@ Additional attribute end_date for Question.
 ![Iteration2](https://github.com/ParimaSA/ku-polls/blob/main/domain%20model/iteration2.png)
 
 ### Iteration 3 Domain Model
+Add User and Vote models. Only authenticate user can vote to the poll and 
 ![Iteration3](https://github.com/ParimaSA/ku-polls/blob/main/domain%20model/iteration3.png)
+<br>
+From lasted model which we can get total votes of each choice from Choice.votes, we will use this method instead.
 ```
     def votes(choice: Choice) -> int:`
         """Return the total number of votes for a choice."""`
-        return Votes.filter(choice = choice.text).count()
+        return Votes.objects.get(choice = choice).count()
 ```
 `
 
