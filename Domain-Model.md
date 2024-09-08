@@ -11,7 +11,7 @@ Additional attribute end_date for Question.
 ![Iteration2](https://github.com/ParimaSA/ku-polls/blob/main/domain%20model/iteration2.png)
 
 ### Iteration 3 Domain Model
-Add User and Vote models. Only authenticate user can vote to the poll and 
+Add User and Vote models. Only authenticated user can vote to the poll and they get only 1 vote per poll. 
 ![Iteration3](https://github.com/ParimaSA/ku-polls/blob/main/domain%20model/iteration3.png)
 <br>
 From lasted model which we can get total votes of each choice from Choice.votes, we will use this method instead.
