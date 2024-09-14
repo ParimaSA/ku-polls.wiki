@@ -7,6 +7,7 @@ Process in this iteration is tracked on [Iteration 4 Taskboard](https://github.c
 ## Features
 **Features to implement in this iteration:**
 1. In index page, display all polls sorted by date, from newest to oldest.
+2. User can delete their selected vote.
 
 <br>
 
@@ -14,6 +15,7 @@ Process in this iteration is tracked on [Iteration 4 Taskboard](https://github.c
 | Milestone |
 |-----------|
 | User can see all polls sorted by date, from newest to oldest.|
+| User will be able to delete their vote, if they are voted.|
 
 <br>
 
