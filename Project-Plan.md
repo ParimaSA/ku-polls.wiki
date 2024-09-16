@@ -52,8 +52,8 @@ Each iteration starts on Monday and ends on Sunday.
   - *Note: Github can automatically add Tasks to the issue tracker, too.*
 
 ## Technology and Tools
-
 - The application is written in Python using the Django web framework.
+- Github for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - Pycharm IDE for coding and running tests.
