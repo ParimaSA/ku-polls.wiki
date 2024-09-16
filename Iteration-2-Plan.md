@@ -18,13 +18,11 @@ Process in this iteration is tracked on [Iteration 2 Taskboard](https://github.c
 <br>
 
 ## Milestone
-| Milestone |
-|-----------|
-| A poll open after pub_date and close after end_date. |
-| Visitor can not vote when the poll is closed.|
-| Application correctly navigate between each page.|
-| Error message appear when there is an error.|
-| Configuration data has been seperated.|
+* A poll open after pub_date and close after end_date.
+* Visitor can not vote when the poll is closed.
+* Application correctly navigate between each page.
+* Error message appear when there is an error.
+* Configuration data has been seperated.
 
 <br>
 
