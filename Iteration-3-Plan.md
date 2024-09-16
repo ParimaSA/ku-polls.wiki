@@ -17,12 +17,10 @@ Process in this iteration is tracked on [Iteration 3 Taskboard](https://github.c
 <br>
 
 ## Milestone
-| Milestone |
-|-----------|
-| Authenticate user can vote to a poll|
-| User can vote on each poll only once|
-| User can change his/her previous vote|
-| Visitor can not vote, but they can see the poll's choices and result|
+* Authenticate user can vote to a poll.
+* User can vote on each poll only once.
+* User can change his/her previous vote.
+* Visitor can not vote, but they can see the poll's choices and result.
 
 <br>
 
