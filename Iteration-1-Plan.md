@@ -18,11 +18,9 @@ Process in this iteration is tracked on [Iteration 1 Taskboard](https://github.c
 <br>
 
 ## Milestone
-| Milestone |
-|-----------|
-| Application displays a list of active poll questions and detail pages with the choices available for each question. |
-| A visitor can select and submit a choice ("vote") for a poll question. |
-| Application correctly shows total "votes" for each choice in each poll. The results are persistent across app restarts.|
+* Application displays a list of active poll questions and detail pages with the choices available for each question.
+* A visitor can select and submit a choice ("vote") for a poll question.
+* Application correctly shows total "votes" for each choice in each poll. The results are persistent across app restarts.
 
 <br>
 
