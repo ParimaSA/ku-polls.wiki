@@ -2,8 +2,6 @@
 Add authentication to a website, only authenticate user can vote.
 Process in this iteration is tracked on [Iteration 3 Taskboard](https://github.com/users/ParimaSA/projects/1/views/4)
 
-<br>
-
 ## Features
 **Features to implement in this iteration:**
 1. A visitor must authenticate (login) in order to submit a vote or change his vote(s).
@@ -14,18 +12,14 @@ Process in this iteration is tracked on [Iteration 3 Taskboard](https://github.c
 6. A visitor can login and logout.
 7. A link for “Login” or “Logout” is shown on all web pages.
 
-<br>
-
 ## Milestone
 * Authenticate user can vote to a poll.
 * User can vote on each poll only once.
 * User can change his/her previous vote.
 * Visitor can not vote, but they can see the poll's choices and result.
 
-<br>
-
 ## Acceptance Criteria
 The project can run successfully without error, and all features implemented in this iteration can work properly. 
-<br>
+
 
 
