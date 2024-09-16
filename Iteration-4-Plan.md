@@ -12,10 +12,8 @@ Process in this iteration is tracked on [Iteration 4 Taskboard](https://github.c
 <br>
 
 ## Milestone
-| Milestone |
-|-----------|
-| User can see all polls sorted by date, from newest to oldest.|
-| User will be able to delete their vote, if they are voted.|
+* User can see all polls sorted by date, from newest to oldest.
+* User will be able to delete their vote, if they are voted.
 
 <br>
 
