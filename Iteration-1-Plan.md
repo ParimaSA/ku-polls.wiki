@@ -2,8 +2,6 @@
 Learn Django and implement KU Polls using the [Django Tutorial](https://docs.djangoproject.com/en/4.1/intro/tutorial01/).
 Process in this iteration is tracked on [Iteration 1 Taskboard](https://github.com/users/ParimaSA/projects/1)
 
-<br>
-
 ## Features
 **Features to implement in this iteration:**
 1. Display a list of poll questions with multiple choices.
@@ -15,18 +13,14 @@ Process in this iteration is tracked on [Iteration 1 Taskboard](https://github.c
 **Features not implemented in this iteration:**
 * we will not implement any authentication and, as a result, will not track who has replied to each poll question.
 * a user cannot change a previously submitted poll choice, although he can submit another choice (“vote”)
-<br>
 
 ## Milestone
 * Application displays a list of active poll questions and detail pages with the choices available for each question.
 * A visitor can select and submit a choice ("vote") for a poll question.
 * Application correctly shows total "votes" for each choice in each poll. The results are persistent across app restarts.
 
-<br>
-
 ## Acceptance Criteria
 The project can run successfully without error, and all features implemented in this iteration can work properly.
 
-<br>
 
 
