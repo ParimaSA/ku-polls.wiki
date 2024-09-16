@@ -2,12 +2,12 @@
 
 
 ## Documents
-| Document | Description | 
-|:--------:|:--------:|
-|[[Vision and Scope]]||
-|[[Requirements]]|Functional and Non-Functional requirement for this application|
-|[[Project Plan]]|Plan of this project seperate into 4 iteration|
-|[[Domain Model]] |Domain model for each iteration|
+|      Document      |                         Description                          | 
+|:------------------:|:------------------------------------------------------------:|
+|[[Vision and Scope]]|Define the vision and scope of the application.               |
+|[[Requirements]]    |Functional and Non-Functional requirement for this application|
+|[[Project Plan]]    |Overview of the development process in this project           |
+|[[Domain Model]]    |Domain model for each iteration                               |
 
 
 ## Iteration Plan
