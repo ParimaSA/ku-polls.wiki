@@ -8,12 +8,14 @@ Process in this iteration is tracked on [Iteration 4 Taskboard](https://github.c
 **Features to implement in this iteration:**
 1. In index page, display all polls sorted by date, from newest to oldest.
 2. User can delete their selected vote.
+3. Sign up feature, user will be able to register new account.
 
 <br>
 
 ## Milestone
 * User can see all polls sorted by date, from newest to oldest.
 * User will be able to delete their vote, if they are voted.
+* User will be able to create new account.
 
 <br>
 
